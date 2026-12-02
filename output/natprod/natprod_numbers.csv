@@ -1,0 +1,9 @@
+,value
+n_coconut,526289.0
+n_pubchem,99129693.0
+mean_deficit,2.528369932107946
+frac_no_repeat,0.5212839333522076
+deficit_no_repeat,2.4268549376329376
+deficit_repeat,2.6389117319366404
+max_bound_pubchem,24.0
+max_bound_coconut,14.0
